@@ -1,0 +1,18 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="|m-Xb*HXQ)b?0}k=ww!#">mySprite</variable><variable type="KIND_SpriteKind" id="bYJyOyw$Hma:QV|ND|2J">Player</variable><variable type="KIND_SpriteKind" id="fYK]dC`@KpA`:tqMuwc+">Projectile</variable><variable type="KIND_SpriteKind" id="[+iyA4Fwb67a)E7;aCv!">Food</variable><variable type="KIND_SpriteKind" id="8Dn_rQh(oEzH-OALciCm">Enemy</variable></variables><block type="pxt-on-start" id="*/szu}!=17$hu3tFst){" x="41" y="70"><statement name="HANDLER"><block type="variables_set" id="F1#,U)g0mDjUw5i%!pnB"><field name="VAR" id="|m-Xb*HXQ)b?0}k=ww!#">mySprite</field><value name="VALUE"><shadow type="math_number" id="}_Sjf1^R@6f%pvX%1))L"><field name="NUM">0</field></shadow><block type="spritescreate" id="!uGs)=eWcQD1_D0w|eaM"><value name="img"><shadow type="screen_image_picker" id="q0-,]RXCWPIy1)]yl7cU"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="BY7+MupV;WXssDhsGl91"><field name="MEMBER">Player</field></shadow></value></block></value><next><block type="set_current_tilemap" id="|4e}T1vHXxg:CUJ)^7[w"><value name="tilemap"><shadow type="tiles_tilemap_editor" id="z~69STVfGoWTmY=xnBaB"><field name="tilemap">tilemap`level1`</field><data>{"commentRefs":[],"fieldData":{"tilemap":"level1"}}</data></shadow></value></block></next></block></statement></block></xml>
